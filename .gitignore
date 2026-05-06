@@ -1,0 +1,86 @@
+# .gitignore for Node + Vite + React + TypeScript + Tailwind
+# Generated: May 2026
+
+# Node
+node_modules/
+
+# Vite build output
+dist/
+
+# Cache
+.cache/
+.vite/
+.parcel-cache/
+
+# Build outputs
+build/
+lib/
+
+# TypeScript incremental build info
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Env files
+.env
+.env.*.local
+.env.local
+
+# Coverage
+coverage/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# Misc
+*.tgz
+.cache-loader/
+
+# Optional: ignore lockfiles if you really want (usually keep them)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Prisma (if present)
+prisma/dev.db
+
+# Testing
+coverage/
+.jest/
+
+# Debug
+.vscode-test/
+
+# Storybook
+.storybook/out/
+
+# Editor history
+.history/
+
+# Turborepo
+.turbo/
+
+# Mac/Linux/Windows swap files
+*~
+*.swp
+
+# End of file
